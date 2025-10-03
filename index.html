@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>🚀 Amal Harian Astronot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <h2>🚀 Amal Harian </h2>
+    <button id="toggleTheme">🌙</button>
+  </div>
+
+  <ul class="todo-list">
+    <li>
+      <input type="checkbox" id="task1" />
+      <label for="task1">Bangun Pagi</label>
+    </li>
+    <li>
+      <input type="checkbox" id="task2" />
+      <label for="task2">Rapihin Kasur</label>
+    </li>
+    <li>
+      <input type="checkbox" id="task3" />
+      <label for="task3">Sholat Wajib Tepat Waktu</label>
+    </li>
+    <li>
+      <input type="checkbox" id="task4" />
+      <label for="task4">Olahraga Ringan Pagi</label>
+    </li>
+    <li>
+      <input type="checkbox" id="task5" />
+      <label for="task5">Mandi Pagi</label>
+    </li>
+    <li>
+      <input type="checkbox" id="task6" />
+      <label for="task6">Makan Pagi</label>
+    </li>
+    <li>
+      <input type="checkbox" id="task7" />
+      <label for="task7">Membaca Doa Harian</label>
+    </li>
+    <li>
+      <input type="checkbox" id="task7" />
+      <label for="task7">Ngaji</label>
+    </li>
+    <li>
+      <input type="checkbox" id="task7" />
+      <label for="task7">Baca Buku</label>
+    </li>
+    <li>
+      <input type="checkbox" id="task7" />
+      <label for="task7">Istighfar dan Dzikir</label>
+    </li>
+    <li>
+      <input type="checkbox" id="task7" />
+      <label for="task7">Sholawat 100x</label>
+    </li>
+  </ul>
+
+  <!-- Astronot PNG dekorasi -->
+  <img src="c:\Users\PC01\Downloads\pngtree-astronaut-vector-illustration-png-image_4086264-removebg-preview.png" alt="astronaut" class="astronaut">
+
+  <script>
+    const toggleBtn = document.getElementById("toggleTheme");
+    const body = document.body;
+
+    toggleBtn.addEventListener("click", () => {
+      body.classList.toggle("light");
+      toggleBtn.textContent = body.classList.contains("light") ? "☀️" : "🌙";
+    });
+  </script>
+</body>
+</html>
